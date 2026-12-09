@@ -9,5 +9,7 @@ Summary: Black-and-white, text-only calendar
 Description: |
   Shows the calendars the phone already syncs (Google, Infomaniak, Nextcloud…) as
   plain text: agenda, month, week, day. No colour codes — an event's calendar is named
-  in words. Create, edit, repeat, remind, drag to move. No account or network of its
-  own.
+  in words. Create, edit, repeat, remind, drag to move. No account, and no network
+  use outside the optional assistant: off by default, it carries out an instruction
+  you type or dictate ("dentist Thursday at 2 pm") through Claude, with your own
+  Anthropic API key, and shows every change or deletion before writing it.
