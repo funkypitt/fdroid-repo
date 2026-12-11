@@ -7,10 +7,11 @@ Name: Reader's Recorder
 SourceCode: https://github.com/funkypitt/readers-recorder
 IssueTracker: https://github.com/funkypitt/readers-recorder/issues
 WebSite: https://github.com/funkypitt/readers-recorder
-Summary: Black-and-white voice recorder, transcribed on the phone, optional WebDAV sync
+Summary: Black-and-white voice recorder and audio transcriber, on the phone, optional WebDAV export
 Description: |
-  One tap records a memo, a lecture or a conversation, screen off included. The phone
-  itself writes the transcript (whisper.cpp), evens the loudness and can list the main
-  points (beta) — by default nothing leaves it. Optionally, recordings and transcripts
-  are synced with your own WebDAV folder (kDrive, Nextcloud…), where your own computer
-  can transcribe in the phone's place. Text only, six languages.
+  One tap records, screen off included, or imports an existing audio file. The phone itself
+  writes the transcript offline (whisper.cpp, large-v3-turbo), evens out loudness on a
+  listening copy and can list the main points (beta) — by default nothing leaves it.
+  Downloaded models can be managed and deleted at any time from the installed-models screen.
+  Optionally, recordings and transcripts are exported to your own WebDAV folder (kDrive,
+  Nextcloud…). Text only, six languages.
