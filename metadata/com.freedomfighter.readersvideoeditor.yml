@@ -4,6 +4,7 @@ Categories:
 - Multimedia
 License: MIT
 Name: Reader's Video Editor
+SourceCode: https://github.com/funkypitt/readers-video-editor-android
 Summary: Cut a video by marking its transcript, entirely on the phone
 Description: |
   Open a video or a sound recording: the app writes down what is said, and you mark on
