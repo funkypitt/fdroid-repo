@@ -1,0 +1,18 @@
+AuthorName: Pierre Gallaz
+AuthorWebSite: https://gallaz.ch/apps
+Categories:
+- Multimedia
+- Reading
+License: MIT
+Name: Reader's Dharma
+SourceCode: https://github.com/funkypitt/readers-dharma
+IssueTracker: https://github.com/funkypitt/readers-dharma/issues
+WebSite: https://github.com/funkypitt/readers-dharma
+Summary: 'Transcribe, read page by page and listen offline to Dharma Seed talks'
+Description: |
+  Searches, streams and downloads the 49,400+ Buddhist talks and guided meditations
+  hosted on Dharma Seed, with an offline full-text index, thirty Canon and talk themes,
+  and filtering by spoken language. Any talk can be transcribed locally on the phone and
+  read page by page like a book (or exported as EPUB to Reader's Books), with personal
+  notes, shareable collections, local MP3 folder export and direct dāna links to Dharma
+  Seed and the teachers. No account, no analytics, nothing uploaded.
