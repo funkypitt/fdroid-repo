@@ -1,0 +1,20 @@
+AuthorName: Pierre Gallaz
+AuthorWebSite: https://gallaz.ch/apps
+Categories:
+- Reading
+License: GPL-3.0-only
+Name: Reader's Poems
+SourceCode: https://github.com/funkypitt/readers-poems
+IssueTracker: https://github.com/funkypitt/readers-poems/issues
+WebSite: https://github.com/funkypitt/readers-poems
+Summary: One public-domain poem a day in six languages, quiet and offline
+Description: |
+  Offers one public-domain poem to read each day of the year in English, French, German,
+  Spanish, Portuguese or Russian. Each language carries its own anthology of 365 complete
+  poems written originally in that language, ordered so centuries, authors and poetic forms
+  alternate from day to day. Opens on a warm paper book-page theme set in Literata serif
+  (with a discreet theme button for white on black, black on white and eight colour palettes).
+  One or several languages can be ticked, the last seven past days remain consultable without
+  unveiling upcoming poems, and any poem can be shared as plain text or as a typeset A4 PDF,
+  accompanied by a home-screen widget and a Reader's Launcher tile. No account, no network
+  permission: nothing leaves the phone.
