@@ -2,13 +2,13 @@ AuthorName: Pierre Gallaz
 AuthorWebSite: https://gallaz.ch/eink
 Categories:
 - Games
-CurrentVersionCode: 63
+CurrentVersionCode: 66
 IssueTracker: https://github.com/funkypitt/local-2p-games/issues
 License: MIT
 SourceCode: https://github.com/funkypitt/local-2p-games
 Description: |
-  4 in a Row, Caro, Awalé, Memory, Duck Chess, Tank Wars, Word Clash, Reversi, Tennis,
-  Pool, Carrom, Air Hockey, Mini Golf, Star Clash, Hangman and Horse Jump, for two
+  4 in a Row, Caro, Boo Crew, Awalé, Memory, Duck Chess, Tank Wars, Word Clash, Reversi,
+  Tennis, Pool, Carrom, Air Hockey, Mini Golf, Star Clash, Hangman and Horse Jump, for two
   players on one phone. Rules behind a ? in each game. Works without any connection and
   asks for no permission. No ads, no accounts, no purchases.
 WebSite: https://github.com/funkypitt/local-2p-games
